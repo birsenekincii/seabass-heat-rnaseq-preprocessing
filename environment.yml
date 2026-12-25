@@ -1,0 +1,9 @@
+name: seqproj
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - sra-tools=3.4.1
+  - fastqc=0.12.1
+  - multiqc=1.35
+  - fastp=1.4.0

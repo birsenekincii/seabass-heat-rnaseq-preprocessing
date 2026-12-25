@@ -1,0 +1,9 @@
+sample	run	read_pairs_before_M	read_pairs_after_M	passed_pct	reads_adapter_trimmed	q30_before_pct	q30_after_pct	gc_pct
+brain_control	SRR8444980	42.82	41.56	97.05	707263	92.42	93.85	46
+brain_heat	SRR12012382	32.87	31.72	96.51	328160	90.64	92.41	46
+muscle_control	SRR8444965	40.33	39.54	98.04	203388	93.76	94.81	50
+muscle_heat	SRR12012375	40.23	39.54	98.29	207092	94.44	95.36	50
+liver_control	SRR8444982	42.22	40.87	96.81	990177	92.54	94.04	48
+liver_heat	SRR12012389	32.07	30.73	95.84	1120087	93.38	95.19	48
+testis_control	SRR8444970	54.07	52.60	97.28	287034	91.60	93.04	45
+testis_heat	SRR12012377	40.41	39.59	97.97	197788	93.70	94.79	45
