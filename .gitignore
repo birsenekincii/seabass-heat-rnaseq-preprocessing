@@ -1,0 +1,16 @@
+# Large sequencing data and generated outputs
+raw/
+clean/
+qc_before/
+qc_after/
+fastp_reports/
+logs/
+*.sra
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.log
+nohup.out
+
+# SRA Run Selector exports
+GSE*.csv
